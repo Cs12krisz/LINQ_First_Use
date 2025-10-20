@@ -1,0 +1,14 @@
+C:\Users\CsKrisz\source\repos\LINQ_First_Use\bin\Debug\net8.0\LINQ_First_Use.exe
+C:\Users\CsKrisz\source\repos\LINQ_First_Use\bin\Debug\net8.0\LINQ_First_Use.deps.json
+C:\Users\CsKrisz\source\repos\LINQ_First_Use\bin\Debug\net8.0\LINQ_First_Use.runtimeconfig.json
+C:\Users\CsKrisz\source\repos\LINQ_First_Use\bin\Debug\net8.0\LINQ_First_Use.dll
+C:\Users\CsKrisz\source\repos\LINQ_First_Use\bin\Debug\net8.0\LINQ_First_Use.pdb
+C:\Users\CsKrisz\source\repos\LINQ_First_Use\obj\Debug\net8.0\LINQ_First_Use.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CsKrisz\source\repos\LINQ_First_Use\obj\Debug\net8.0\LINQ_First_Use.AssemblyInfoInputs.cache
+C:\Users\CsKrisz\source\repos\LINQ_First_Use\obj\Debug\net8.0\LINQ_First_Use.AssemblyInfo.cs
+C:\Users\CsKrisz\source\repos\LINQ_First_Use\obj\Debug\net8.0\LINQ_First_Use.csproj.CoreCompileInputs.cache
+C:\Users\CsKrisz\source\repos\LINQ_First_Use\obj\Debug\net8.0\LINQ_First_Use.dll
+C:\Users\CsKrisz\source\repos\LINQ_First_Use\obj\Debug\net8.0\refint\LINQ_First_Use.dll
+C:\Users\CsKrisz\source\repos\LINQ_First_Use\obj\Debug\net8.0\LINQ_First_Use.pdb
+C:\Users\CsKrisz\source\repos\LINQ_First_Use\obj\Debug\net8.0\LINQ_First_Use.genruntimeconfig.cache
+C:\Users\CsKrisz\source\repos\LINQ_First_Use\obj\Debug\net8.0\ref\LINQ_First_Use.dll
